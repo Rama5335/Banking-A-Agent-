@@ -1,0 +1,5 @@
+DB_HOST = "localhost"
+DB_NAME = "RetailBankingDB"
+DB_USER = "postgres"
+DB_PASSWORD = "123456"
+DB_PORT = "5432"
